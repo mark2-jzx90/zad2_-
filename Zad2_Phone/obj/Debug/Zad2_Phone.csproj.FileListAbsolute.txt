@@ -1,0 +1,13 @@
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\bin\Debug\Zad2_Phone.exe.config
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\bin\Debug\Zad2_Phone.exe
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\bin\Debug\Zad2_Phone.pdb
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\MainWindow.baml
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\MainWindow.g.cs
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\App.g.cs
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone_MarkupCompile.cache
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone.g.resources
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone.Properties.Resources.resources
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone.exe
+C:\Users\305-10\Desktop\Pr_21\Zad2_Phone\obj\Debug\Zad2_Phone.pdb
